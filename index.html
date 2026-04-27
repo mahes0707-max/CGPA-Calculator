@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>CGPA Calculator — AI & DS</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="app">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-logo">AI<br>DS</div>
+    <div class="header-title">
+      <h1>CGPA Calculator</h1>
+      <p>Artificial Intelligence & Data Science · Anna University</p>
+    </div>
+    <div class="header-cgpa">
+      <!-- <div class="live-badge">LIVE</div> -->
+      <div>
+        <div class="header-gpa-val" id="headerCGPA">—</div>
+        <div class="header-gpa-lbl">Overall CGPA</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- THEME TOGGLE -->
+  <button id="theme-toggle" onclick="toggleTheme()" title="Toggle light/dark mode">
+    <span id="theme-icon">☀️</span>
+  </button>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar" id="sidebar"></aside>
+
+  <!-- MAIN -->
+  <main class="main" id="main"></main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
