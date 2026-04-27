@@ -84,10 +84,10 @@ const SEMS=[
   {name:'Semester VI',short:'SEM VI',credits:18,
    theory:[
     {code:'CS3691',name:'Embedded Systems and IoT'},
-    {code:'OE001',name:'Food Nutrition and Health'},
-    {code:'PE003',name:'Network Security'},
-    {code:'PE004',name:'Digital Marketing'},
-    {code:'PE005',name:'Virtualization'},
+    {code:'OBT351',name:'Food Nutrition and Health'},
+    {code:'CCS354',name:'Network Security'},
+    {code:'CCS347',name:'Digital Marketing'},
+    {code:'CCS372',name:'Virtualization'},
     {code:'NM1022',name:'Naan Mudhalvan – III' },
    ],
    labs:[]},
@@ -117,7 +117,7 @@ const CR={
   'AD3411':2,'AD3461':2,
   'AD3501':3,'CW3551':3,'CS3551':3,'CCS334':3,'PE001':3,'PE002':3, 'NM1022':2,
   'AD3511':2,'AD3512':2,
-  'CS3691':4,'OE001':3,'PE003':3,'PE004':3,'PE005':3,'NM1117':2,
+  'CS3691':4,'OBT351':3,'CCS354':3,'CCS347':3,'CCS372':3,'NM1117':2,
   'GE3791':2,'ME001':3,'OE002':3,'OE003':3,'SB8067':2,
   'AD3811':10,
 };
